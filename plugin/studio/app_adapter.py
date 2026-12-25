@@ -145,12 +145,6 @@ class VoxtralVoiceEngine:
             "voxtral_model": str(ctx.get_setting("voxtral_model") or ""),
         }
 
-    def validate_environment(self) -> None:
-        raise NotImplementedError("Voxtral readiness is reported by describe_health(), not validate_environment().")
-
-    def build_voice_asset(self, request: dict[str, object]) -> dict[str, object]:
-        raise NotImplementedError("Voxtral does not build voice assets through the app adapter.")
-
     def validate_request(self, request: dict[str, object]) -> None:
         """Describe Voxtral request validation."""
         if not isinstance(request, dict):
