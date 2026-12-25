@@ -55,6 +55,9 @@
     "hide_metadata_when_verified": true,
     "hide_verification_guidance": true,
     "help_label": "Open Mistral API key instructions",
-    "help_url": "https://help.mistral.ai/en/articles/347464-how-do-i-create-api-keys-within-a-workspace"
+    "help_url": "https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key",
+    "links": [
+      {"label": "Open Mistral console", "url": "https://console.mistral.ai/api-keys"}
+    ]
   }
 }
